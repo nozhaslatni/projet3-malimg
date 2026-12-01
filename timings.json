@@ -1,0 +1,6 @@
+{
+  "decoupage_s": 22.4,
+  "cnn_s": 54.0,
+  "mobilenet_phase1_s": 151.1,
+  "mobilenet_finetuning_s": 86.4
+}

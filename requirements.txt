@@ -1,0 +1,12 @@
+# Versions utilisées pour l'exécution de référence du 30 novembre 2026 (Google Colab, GPU T4)
+# Voir aussi environment_versions.txt. Python 3.13.16 d'après ce fichier.
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+seaborn==0.13.2
+pillow==11.3.0
+tensorflow==2.21.0
+keras==3.13.2
+# Téléchargement du jeu de données (installé par le notebook, version non enregistrée)
+kaggle

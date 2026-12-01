@@ -1,0 +1,13 @@
+Condition,Model,Macro F1,Accuracy
+"Pad 5% (zeros), format d'origine",CNN,0.9393192587206569,0.962800875273523
+"Pad 5% (zeros), format d'origine",MobileNetV2 fine-tuned,0.8238271005374189,0.8271334792122538
+"Pad 10% (zeros), format d'origine",CNN,0.5147653075184466,0.39314369073668853
+"Pad 10% (zeros), format d'origine",MobileNetV2 fine-tuned,0.6714832828791764,0.437636761487965
+"Pad 25% (zeros), format d'origine",CNN,0.0850300628444703,0.08460977388767323
+"Pad 25% (zeros), format d'origine",MobileNetV2 fine-tuned,0.6631349180590281,0.4164843180160467
+"Pad 5% (random), format d'origine",CNN,0.9474306767695996,0.9649890590809628
+"Pad 5% (random), format d'origine",MobileNetV2 fine-tuned,0.8214308159916908,0.8110867979576951
+"Pad 10% (random), format d'origine",CNN,0.6855023355642552,0.7337709700948213
+"Pad 10% (random), format d'origine",MobileNetV2 fine-tuned,0.7478092151088805,0.7578409919766593
+"Pad 25% (random), format d'origine",CNN,0.18856881242981718,0.42304886943836617
+"Pad 25% (random), format d'origine",MobileNetV2 fine-tuned,0.7085937789123359,0.7272064186725018
